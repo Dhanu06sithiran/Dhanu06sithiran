@@ -67,6 +67,27 @@ function statusLabel(theme, sample, x = 24, y = 24) {
   return sample ? label(x, y, "Sample data", { fill: theme.secondary, size: 12, cls: "fade", delay: 80 }) : "";
 }
 
+function wrapText(value, maxChars, maxLines = 3) {
+  const words = value.split(/\s+/).filter(Boolean);
+  const lines = [];
+  let line = "";
+  for (const word of words) {
+    const candidate = line ? `${line} ${word}` : word;
+    if (candidate.length <= maxChars || !line) {
+      line = candidate;
+    } else {
+      lines.push(line);
+      line = word;
+    }
+    if (lines.length === maxLines - 1 && line.length > maxChars) {
+      lines.push(`${line.slice(0, maxChars - 1)}…`);
+      return lines;
+    }
+  }
+  if (line) lines.push(line);
+  return lines.slice(0, maxLines);
+}
+
 function pixelName(theme) {
   const layout = layoutText(config.name);
   const cells = [];
@@ -177,8 +198,8 @@ async function renderStats(theme) {
     const blocks = logBlocks(value, max, 8);
     body.push(label(x + 36, 76, formatNumber(value), { fill: theme.text, size: 15, cls: "drop", delay: index * 90, anchor: "middle" }));
     for (let block = 0; block < blocks; block += 1) {
-      const y = 326 - block * 34;
-      body.push(`<rect x="${x}" y="${y}" width="72" height="52" rx="8" fill="${theme.squares[Math.min(4, 1 + Math.floor(block / 2))]}" class="drop" style="--d:${index * 90 + block * 70}ms"/>`);
+      const y = 326 - block * 26;
+      body.push(`<rect x="${x}" y="${y}" width="72" height="26" rx="6" fill="${theme.squares[Math.min(4, 1 + Math.floor(block / 2))]}" class="drop" style="--d:${index * 90 + block * 70}ms"/>`);
     }
     body.push(label(x + 36, 390, name, { fill: theme.secondary, size: 11, cls: "fade", delay: index * 90 + 400, anchor: "middle" }));
   });
@@ -260,7 +281,11 @@ async function renderProject(theme, name, index) {
   const repo = data.repositories.find((item) => item.name === project.name);
   const body = [];
   body.push(label(28, 24, project.name, { fill: theme.text, size: 18, cls: "fade", delay: index * 80 }));
-  body.push(label(28, 64, project.description || repo?.description || "", { fill: theme.secondary, size: 13, cls: "fade", delay: index * 80 + 120 }));
+  const description = project.description || repo?.description || "";
+  const descriptionLines = wrapText(description, 55, 3);
+  descriptionLines.forEach((line, lineIndex) => {
+    body.push(label(28, 64 + lineIndex * 22, line, { fill: theme.secondary, size: 13, cls: "fade", delay: index * 80 + 120 + lineIndex * 60 }));
+  });
   body.push(square(28, 202, 14, repo?.languageColor || theme.accent, "pop", index * 80 + 220));
   body.push(label(52, 198, project.language || repo?.language || "", { fill: theme.text, size: 13, cls: "fade", delay: index * 80 + 240 }));
   const tags = repo?.topics?.slice(0, 3) || [];
