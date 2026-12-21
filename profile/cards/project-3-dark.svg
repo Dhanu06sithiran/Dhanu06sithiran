@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="260" viewBox="0 0 630 260" role="img" style="--dur:11s;--shift:6400ms;--travel:441">
+<title>project-3 - dark</title>
+<style><![CDATA[
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:block;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    .pop, .fade, .drop, .flip, .name, .streak, .branch {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .sweep { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pop { animation: pop var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .fade { animation: fade var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .drop { animation: drop var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .flip { animation: flip var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .name { animation: name var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .streak { animation: streak var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .branch { animation: branch var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .sweep { animation: sweep var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.12); }
+      7% { opacity: 1; transform: scale(1); }
+      78% { opacity: 1; transform: scale(1); }
+      90% { opacity: 0; transform: scale(0.12); }
+      100% { opacity: 0; transform: scale(0.12); }
+    }
+    @keyframes fade {
+      0% { opacity: 0; }
+      7% { opacity: 1; }
+      78% { opacity: 1; }
+      90% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { opacity: 0; transform: translateY(-26px); }
+      10% { opacity: 1; transform: translateY(0); }
+      78% { opacity: 1; transform: translateY(0); }
+      90% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 0; }
+    }
+    @keyframes flip {
+      0% { opacity: 0; transform: rotateY(88deg); }
+      12% { opacity: 1; transform: rotateY(0deg); }
+      78% { opacity: 1; transform: rotateY(0deg); }
+      90% { opacity: 0; transform: rotateY(-88deg); }
+      100% { opacity: 0; }
+    }
+    @keyframes name {
+      0%, 16% { opacity: 0; }
+      28% { opacity: 1; }
+      78% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes streak {
+      0%, 34% { opacity: 0; transform: scale(0.4); }
+      46% { opacity: 1; transform: scale(1); }
+      78% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.4); }
+    }
+    @keyframes branch {
+      0% { stroke-dashoffset: 250; }
+      22% { stroke-dashoffset: 250; }
+      52% { stroke-dashoffset: 0; }
+      78% { stroke-dashoffset: 0; }
+      90%, 100% { stroke-dashoffset: 250; }
+    }
+    @keyframes sweep {
+      0%, 22% { opacity: 0; transform: translateX(0); }
+      32% { opacity: 0.9; }
+      48% { opacity: 0; transform: translateX(var(--travel, 560px)); }
+      100% { opacity: 0; transform: translateX(var(--travel, 560px)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .fade, .drop, .flip, .name, .streak, .branch {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sweep { animation: none !important; opacity: 0 !important; }
+    }
+  
+text { font-family: "JetBrains Mono", ui-monospace, monospace; }
+]]></style>
+<rect x="1.5" y="1.5" width="627" height="257" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="28" y="24" fill="#FBF3EC" font-size="18" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:160ms">VeriLens-AI</text><text x="28" y="64" fill="#A98F8B" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:280ms">Description unavailable</text><rect x="28" y="202" width="14" height="14" rx="3.08" fill="#FF5A5E" class="pop" style="--d:380ms"/><text x="52" y="198" fill="#FBF3EC" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:400ms">Language unavailable</text><text x="520" y="24" fill="#A98F8B" font-size="11" text-anchor="end" dominant-baseline="hanging" class="fade" style="--d:400ms">Sample data</text>
+</svg>

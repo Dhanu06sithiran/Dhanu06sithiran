@@ -1,0 +1,26 @@
+{
+  "username": "Dhanu06sithiran",
+  "name": "Dhanusha",
+  "role": "Software Engineer Intern",
+  "location": "Trincomalee, Sri Lanka",
+  "avatar": "avatar.jpg",
+  "branch": "main",
+  "about": [
+    { "message": "Building my GitHub profile", "date": "today" },
+    { "message": "Learning the MERN stack and React", "date": "this week" },
+    { "message": "Shipped a portfolio website", "date": "recently" },
+    { "message": "Started coding", "date": "2024" }
+  ],
+  "stack": ["HTML", "CSS", "JavaScript", "Git"],
+  "projects": [
+    "my-portfolio",
+    "Smart-Garbage-Management-System",
+    "VeriLens-AI",
+    "CURD-operations"
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/Dhanu06sithiran" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dhanusha-sithiran-8b40483a9/" },
+    { "label": "Email", "url": "mailto:dhanushasithiran06@gmail.com" }
+  ]
+}

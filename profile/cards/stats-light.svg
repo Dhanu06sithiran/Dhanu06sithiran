@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="420" viewBox="0 0 630 420" role="img" style="--dur:12s;--shift:7100ms;--travel:441">
+<title>stats - light</title>
+<style><![CDATA[
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:block;src:url("data:font/woff2;base64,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") format("woff2");}
+
+    .pop, .fade, .drop, .flip, .name, .streak, .branch {
+      opacity: 1;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .sweep { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pop { animation: pop var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .fade { animation: fade var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .drop { animation: drop var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .flip { animation: flip var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .name { animation: name var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .streak { animation: streak var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .branch { animation: branch var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+      .sweep { animation: sweep var(--dur) linear infinite; animation-delay: calc(var(--d, 0ms) - var(--shift)); }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.12); }
+      7% { opacity: 1; transform: scale(1); }
+      78% { opacity: 1; transform: scale(1); }
+      90% { opacity: 0; transform: scale(0.12); }
+      100% { opacity: 0; transform: scale(0.12); }
+    }
+    @keyframes fade {
+      0% { opacity: 0; }
+      7% { opacity: 1; }
+      78% { opacity: 1; }
+      90% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { opacity: 0; transform: translateY(-26px); }
+      10% { opacity: 1; transform: translateY(0); }
+      78% { opacity: 1; transform: translateY(0); }
+      90% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 0; }
+    }
+    @keyframes flip {
+      0% { opacity: 0; transform: rotateY(88deg); }
+      12% { opacity: 1; transform: rotateY(0deg); }
+      78% { opacity: 1; transform: rotateY(0deg); }
+      90% { opacity: 0; transform: rotateY(-88deg); }
+      100% { opacity: 0; }
+    }
+    @keyframes name {
+      0%, 16% { opacity: 0; }
+      28% { opacity: 1; }
+      78% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes streak {
+      0%, 34% { opacity: 0; transform: scale(0.4); }
+      46% { opacity: 1; transform: scale(1); }
+      78% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.4); }
+    }
+    @keyframes branch {
+      0% { stroke-dashoffset: 250; }
+      22% { stroke-dashoffset: 250; }
+      52% { stroke-dashoffset: 0; }
+      78% { stroke-dashoffset: 0; }
+      90%, 100% { stroke-dashoffset: 250; }
+    }
+    @keyframes sweep {
+      0%, 22% { opacity: 0; transform: translateX(0); }
+      32% { opacity: 0.9; }
+      48% { opacity: 0; transform: translateX(var(--travel, 560px)); }
+      100% { opacity: 0; transform: translateX(var(--travel, 560px)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .fade, .drop, .flip, .name, .streak, .branch {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sweep { animation: none !important; opacity: 0 !important; }
+    }
+  
+text { font-family: "JetBrains Mono", ui-monospace, monospace; }
+]]></style>
+<rect x="1.5" y="1.5" width="627" height="417" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<text x="34" y="26" fill="#1E0B0C" font-size="20" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:60ms">stats</text><text x="110" y="26" fill="#7A5E5A" font-size="12" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:80ms">Sample data</text><text x="90" y="76" fill="#1E0B0C" font-size="15" text-anchor="middle" dominant-baseline="hanging" class="drop" style="--d:0ms">86</text><rect x="54" y="350" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:0ms"/><rect x="54" y="316" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:70ms"/><rect x="54" y="282" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:140ms"/><rect x="54" y="248" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:210ms"/><rect x="54" y="214" width="72" height="72" rx="15.84" fill="#E1141A" class="drop" style="--d:280ms"/><rect x="54" y="180" width="72" height="72" rx="15.84" fill="#E1141A" class="drop" style="--d:350ms"/><rect x="54" y="146" width="72" height="72" rx="15.84" fill="#9A0B10" class="drop" style="--d:420ms"/><rect x="54" y="112" width="72" height="72" rx="15.84" fill="#9A0B10" class="drop" style="--d:490ms"/><text x="90" y="364" fill="#7A5E5A" font-size="11" text-anchor="middle" dominant-baseline="hanging" class="fade" style="--d:400ms">commits</text><text x="202" y="76" fill="#1E0B0C" font-size="15" text-anchor="middle" dominant-baseline="hanging" class="drop" style="--d:90ms">7</text><rect x="166" y="350" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:90ms"/><rect x="166" y="316" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:160ms"/><rect x="166" y="282" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:230ms"/><rect x="166" y="248" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:300ms"/><text x="202" y="364" fill="#7A5E5A" font-size="11" text-anchor="middle" dominant-baseline="hanging" class="fade" style="--d:490ms">prs</text><text x="314" y="76" fill="#1E0B0C" font-size="15" text-anchor="middle" dominant-baseline="hanging" class="drop" style="--d:180ms">4</text><rect x="278" y="350" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:180ms"/><rect x="278" y="316" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:250ms"/><rect x="278" y="282" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:320ms"/><text x="314" y="364" fill="#7A5E5A" font-size="11" text-anchor="middle" dominant-baseline="hanging" class="fade" style="--d:580ms">issues</text><text x="426" y="76" fill="#1E0B0C" font-size="15" text-anchor="middle" dominant-baseline="hanging" class="drop" style="--d:270ms">3</text><rect x="390" y="350" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:270ms"/><rect x="390" y="316" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:340ms"/><text x="426" y="364" fill="#7A5E5A" font-size="11" text-anchor="middle" dominant-baseline="hanging" class="fade" style="--d:670ms">stars</text><text x="538" y="76" fill="#1E0B0C" font-size="15" text-anchor="middle" dominant-baseline="hanging" class="drop" style="--d:360ms">6</text><rect x="502" y="350" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:360ms"/><rect x="502" y="316" width="72" height="72" rx="15.84" fill="#F7C6BF" class="drop" style="--d:430ms"/><rect x="502" y="282" width="72" height="72" rx="15.84" fill="#F08A80" class="drop" style="--d:500ms"/><text x="538" y="364" fill="#7A5E5A" font-size="11" text-anchor="middle" dominant-baseline="hanging" class="fade" style="--d:760ms">repos</text>
+</svg>
