@@ -337,8 +337,8 @@ ${picture("footer", "Git push origin main, everything up-to-date", "100%")}
 function previewHtml() {
   const names = [...new Set(cardNames.map((name) => name.replace(/-(light|dark)$/, "")))];
   const rows = names.map((name) => {
-    const light = `cards/${name}-light.svg`;
-    const dark = `cards/${name}-dark.svg`;
+    const light = `/profile/cards/${name}-light.svg`;
+    const dark = `/profile/cards/${name}-dark.svg`;
     return `<section><h2>${esc(name)}</h2><div class="pair"><img src="${light}" alt="${esc(name)} light"><img src="${dark}" alt="${esc(name)} dark"></div></section>`;
   }).join("\n");
   return `<!doctype html><html><head><meta charset="utf-8"><title>Profile card preview</title><style>body{margin:0;background:#ddd;font-family:system-ui}.wrap{width:1280px;margin:0 auto;background:#fff;padding:24px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}img{width:100%;height:auto;border:1px solid #aaa}h2{font-size:18px;margin:24px 0 8px}</style></head><body><main class="wrap">${rows}</main></body></html>`;
