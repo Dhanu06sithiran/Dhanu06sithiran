@@ -84,16 +84,15 @@ function pixelName(theme) {
   for (let y = 0; y < rows; y += 1) {
     for (let x = 0; x < cols; x += 1) {
       const level = Math.floor(next() * 5);
-      if (level > 0) {
-        cells.push(square(originX + x * cell, originY + y * cell, 8, theme.squares[level], "pop", x * 18));
+      if (level === 4) {
+        cells.push(square(originX + x * cell, originY + y * cell, 8, theme.squares[1], "pop", x * 18));
       }
     }
   }
-  const glyphSet = new Set(layout.glyphs.map((point) => `${point.x}:${point.y}`));
   for (const point of layout.glyphs) {
     const x = originX + point.x * cell;
     const y = originY + point.y * cell;
-    cells.push(square(x, y, 8, theme.accent, "name", point.x * 42));
+    cells.push(square(x, y, 8, theme.squares[4], "name", point.x * 42));
   }
   const sweepX = originX - 24;
   const sweep = `<rect x="${sweepX}" y="${originY - 12}" width="42" height="96" rx="21" fill="${theme.sweep}" opacity=".24" class="sweep"/>`;
@@ -178,10 +177,10 @@ async function renderStats(theme) {
     const blocks = logBlocks(value, max, 8);
     body.push(label(x + 36, 76, formatNumber(value), { fill: theme.text, size: 15, cls: "drop", delay: index * 90, anchor: "middle" }));
     for (let block = 0; block < blocks; block += 1) {
-      const y = 350 - block * 34;
-      body.push(square(x, y, 72, theme.squares[Math.min(4, 1 + Math.floor(block / 2))], "drop", index * 90 + block * 70));
+      const y = 326 - block * 34;
+      body.push(`<rect x="${x}" y="${y}" width="72" height="52" rx="8" fill="${theme.squares[Math.min(4, 1 + Math.floor(block / 2))]}" class="drop" style="--d:${index * 90 + block * 70}ms"/>`);
     }
-    body.push(label(x + 36, 364, name, { fill: theme.secondary, size: 11, cls: "fade", delay: index * 90 + 400, anchor: "middle" }));
+    body.push(label(x + 36, 390, name, { fill: theme.secondary, size: 11, cls: "fade", delay: index * 90 + 400, anchor: "middle" }));
   });
   await save("stats", 630, 420, theme, body.join(""), { maxDelay: 1100, seconds: 12 });
 }
@@ -216,7 +215,7 @@ async function renderLanguages(theme) {
 async function renderStreak(theme) {
   const body = [];
   body.push(label(34, 24, "contribution streak", { fill: theme.text, size: 20, cls: "fade", delay: 60 }));
-  body.push(statusLabel(theme, data.sampleStreak, 250, 24));
+  body.push(statusLabel(theme, data.sampleStreak, 430, 24));
   const weeks = toWeeks(data.days);
   const level = levelFor(data.days);
   const longest = computeStreaks(data.days);
@@ -237,12 +236,12 @@ async function renderStreak(theme) {
     });
   });
   const right = 898;
-  body.push(label(right, 82, formatNumber(data.totalContributions), { fill: theme.text, size: 30, cls: "fade", delay: 700 }));
+  body.push(label(right, 82, formatNumber(data.totalContributions), { fill: theme.text, size: 34, cls: "fade", delay: 700 }));
   body.push(label(right, 122, "total contributions", { fill: theme.secondary, size: 13, cls: "fade", delay: 760 }));
-  body.push(label(right, 190, `${longest.current} days`, { fill: theme.text, size: 24, cls: "fade", delay: 850 }));
+  body.push(label(right, 190, `${longest.current} days`, { fill: theme.text, size: 30, cls: "fade", delay: 850 }));
   body.push(label(right, 226, "current streak", { fill: theme.secondary, size: 13, cls: "fade", delay: 910 }));
   body.push(label(right, 248, formatRange(longest.currentStart, longest.currentEnd), { fill: theme.secondary, size: 12, cls: "fade", delay: 960 }));
-  body.push(label(right, 302, `${longest.longest} days`, { fill: theme.text, size: 24, cls: "fade", delay: 1040 }));
+  body.push(label(right, 302, `${longest.longest} days`, { fill: theme.text, size: 30, cls: "fade", delay: 1040 }));
   body.push(label(right, 338, "longest streak", { fill: theme.secondary, size: 13, cls: "fade", delay: 1100 }));
   body.push(label(right, 360, formatRange(longest.longestStart, longest.longestEnd), { fill: theme.secondary, size: 12, cls: "fade", delay: 1150 }));
   await save("streak", 1280, 420, theme, body.join(""), { maxDelay: 1500, seconds: 13 });
@@ -257,20 +256,20 @@ async function renderProjectsHeading(theme) {
 }
 
 async function renderProject(theme, name, index) {
-  const repo = data.repositories.find((item) => item.name === name);
+  const project = config.projects[index];
+  const repo = data.repositories.find((item) => item.name === project.name);
   const body = [];
-  body.push(label(28, 24, name, { fill: theme.text, size: 18, cls: "fade", delay: index * 80 }));
-  body.push(label(28, 64, repo?.description || "Description unavailable", { fill: theme.secondary, size: 13, cls: "fade", delay: index * 80 + 120 }));
+  body.push(label(28, 24, project.name, { fill: theme.text, size: 18, cls: "fade", delay: index * 80 }));
+  body.push(label(28, 64, project.description || repo?.description || "", { fill: theme.secondary, size: 13, cls: "fade", delay: index * 80 + 120 }));
   body.push(square(28, 202, 14, repo?.languageColor || theme.accent, "pop", index * 80 + 220));
-  body.push(label(52, 198, repo?.language || "Language unavailable", { fill: theme.text, size: 13, cls: "fade", delay: index * 80 + 240 }));
+  body.push(label(52, 198, project.language || repo?.language || "", { fill: theme.text, size: 13, cls: "fade", delay: index * 80 + 240 }));
   const tags = repo?.topics?.slice(0, 3) || [];
   tags.forEach((tag, tagIndex) => {
     const x = 28 + tagIndex * 112;
     body.push(`<rect x="${x}" y="${232}" width="102" height="24" rx="12" fill="${theme.border}" class="fade" style="--d:${index * 80 + tagIndex * 70}ms"/>`);
     body.push(label(x + 51, 236, tag.slice(0, 11), { fill: theme.secondary, size: 10, cls: "fade", delay: index * 80 + tagIndex * 70, anchor: "middle" }));
   });
-  if (!github.fetchedAt) body.push(label(520, 24, "Sample data", { fill: theme.secondary, size: 11, cls: "fade", delay: 400, anchor: "end" }));
-  await save(`project-${index + 1}`, 630, 260, theme, body.join(""), { maxDelay: 900, seconds: 11, text: name });
+  await save(`project-${index + 1}`, 630, 260, theme, body.join(""), { maxDelay: 900, seconds: 11, text: project.name });
 }
 
 async function renderLink(theme, link, index) {
@@ -301,10 +300,10 @@ function picture(name, alt, width) {
 }
 
 function readme() {
-  const projectCards = config.projects.map((name, index) => {
-    const repo = data.repositories.find((item) => item.name === name);
-    const url = repo?.url || `https://github.com/${config.username}/${name}`;
-    return `<a href="${url}">${picture(`project-${index + 1}`, `${name} project card`, "49%")}</a>`;
+  const projectCards = config.projects.map((project, index) => {
+    const repo = data.repositories.find((item) => item.name === project.name);
+    const url = repo?.url || `https://github.com/${config.username}/${project.name}`;
+    return `<a href="${url}">${picture(`project-${index + 1}`, `${project.name} project card`, "49%")}</a>`;
   });
   const linkCards = config.links.map((link, index) =>
     `<a href="${link.url}">${picture(`link-${index + 1}`, `${link.label} link card`, "23%")}</a>`);
@@ -353,7 +352,7 @@ for (const theme of [THEMES.light, THEMES.dark]) {
   await renderLanguages(theme);
   await renderStreak(theme);
   await renderProjectsHeading(theme);
-  for (let i = 0; i < config.projects.length; i += 1) await renderProject(theme, config.projects[i], i);
+  for (let i = 0; i < config.projects.length; i += 1) await renderProject(theme, config.projects[i].name, i);
   for (let i = 0; i < config.links.length; i += 1) await renderLink(theme, config.links[i], i);
   await renderFooter(theme);
 }

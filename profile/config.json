@@ -13,10 +13,26 @@
   ],
   "stack": ["HTML", "CSS", "JavaScript", "Git"],
   "projects": [
-    "my-portfolio",
-    "Smart-Garbage-Management-System",
-    "VeriLens-AI",
-    "CURD-operations"
+    {
+      "name": "my-portfolio",
+      "description": "My Personal Portfolio Website",
+      "language": "CSS"
+    },
+    {
+      "name": "Smart-Garbage-Management-System",
+      "description": "A PHP web app for buying and selling recyclable garbage with user accounts and feedback.",
+      "language": "PHP"
+    },
+    {
+      "name": "VeriLens-AI",
+      "description": "A Laravel AI fact-checking app that analyzes text, URLs, and images for authenticity.",
+      "language": "Blade"
+    },
+    {
+      "name": "CURD-operations",
+      "description": "A Spring Boot CRUD app for managing news entries and fake/real predictions.",
+      "language": "Java"
+    }
   ],
   "links": [
     { "label": "GitHub", "url": "https://github.com/Dhanu06sithiran" },
