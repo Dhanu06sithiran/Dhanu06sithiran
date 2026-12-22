@@ -84,6 +84,6 @@
   
 text { font-family: "JetBrains Mono", ui-monospace, monospace; }
 ]]></style>
-<rect x="1.5" y="1.5" width="1277" height="117" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<text x="46" y="36" fill="#FBF3EC" font-size="22" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:100ms">projects</text><text x="46" y="70" fill="#A98F8B" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:180ms">selected public repositories</text>
+<rect x="1.5" y="1.5" width="1277" height="117" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<text x="46" y="36" fill="#E6EDF3" font-size="22" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:100ms">projects</text><text x="46" y="70" fill="#8B949E" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:180ms">selected public repositories</text>
 </svg>
