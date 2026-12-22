@@ -85,5 +85,5 @@
 text { font-family: "JetBrains Mono", ui-monospace, monospace; }
 ]]></style>
 <rect x="1.5" y="1.5" width="627" height="257" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-<text x="28" y="24" fill="#E6EDF3" font-size="18" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:0ms">my-portfolio</text><text x="28" y="64" fill="#8B949E" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:120ms">My Personal Portfolio Website</text><rect x="28" y="202" width="14" height="14" rx="3.08" fill="#58A6FF" class="pop" style="--d:220ms"/><text x="52" y="198" fill="#E6EDF3" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:240ms">CSS</text>
+<text x="28" y="24" fill="#E6EDF3" font-size="18" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:0ms">my-portfolio</text><text x="28" y="64" fill="#8B949E" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:120ms">My Personal Portfolio Website</text><rect x="28" y="202" width="14" height="14" rx="3.08" fill="#663399" class="pop" style="--d:220ms"/><text x="52" y="198" fill="#E6EDF3" font-size="13" text-anchor="start" dominant-baseline="hanging" class="fade" style="--d:240ms">CSS</text>
 </svg>
